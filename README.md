@@ -1,5 +1,7 @@
 # Hospital Management System (C++)
 
+![Language](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Desktop-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/Hospital-Management-System?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/Hospital-Management-System/main?label=last%20commit)
+
 A **menu-driven console-based Hospital Management System** developed in **C++**, implementing **Object-Oriented Programming (OOP)** and **core Data Structures** to simulate real hospital operations.
 
 This project is designed for **academic learning** and demonstrates efficient data handling, role-based access, and patient workflow management.
@@ -88,3 +90,9 @@ g++ "src/Hospital Managment System.cpp" -o hospital
 ## Learning Outcomes
 
 Practical use of data structures (AVL trees, queues, priority queues, hash maps, linked lists) in a realistic role-based application, and applying OOP design to model hospital workflows.
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
